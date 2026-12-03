@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hansika Janjanam - Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff5fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #c2185b, #8e44ad);
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        header h2 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd6e7;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #ffe0ed, #eadcff);
+        }
+
+        .home h1 {
+            font-size: 45px;
+            color: #9c2760;
+            margin-bottom: 15px;
+        }
+
+        .home h3 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #c2185b;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .btn:hover {
+            background: #8e44ad;
+        }
+
+        section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: #ad1457;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .skills-container,
+        .projects-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 220px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #ddd;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 18px #d6a1bd;
+        }
+
+        .card h3 {
+            color: #9c2760;
+            margin-bottom: 12px;
+        }
+
+        .education {
+            background: #fce4ec;
+        }
+
+        .contact p {
+            margin: 12px;
+            font-size: 17px;
+        }
+
+        footer {
+            background: #8e2455;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Hansika's Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div>
+            <h3>Hello, Welcome to My Portfolio!</h3>
+            <h1>I'm Hansika Janjanam</h1>
+            <p>
+                First Year B.Tech Student<br>
+                CSE (Data Science)<br>
+                Aspiring Web Developer
+            </p>
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Hansika Janjanam, a first-year B.Tech
+            student at NRI Engineering College.
+            I am interested in technology, web development
+            and learning new skills. I enjoy creating
+            creative websites using HTML and CSS.
+            My goal is to become a skilled developer
+            and build useful projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Creating webpage structures.</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Designing beautiful websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Learning programming basics.</p>
+            </div>
+
+            <div class="card">
+                <h3>Communication</h3>
+                <p>Improving communication skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <h2>My Education</h2>
+
+        <div class="card" style="margin:auto; width:300px;">
+            <h3>B.Tech - CSE (DS)</h3>
+            <p>First Year</p>
+            <p>NRI Engineering College</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>A website to introduce myself and my skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>Registration Form</h3>
+                <p>A simple registration webpage using HTML and CSS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Healthcare Website</h3>
+                <p>A website providing basic healthcare information.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: yourmail@gmail.com</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+        <p>Location: Andhra Pradesh, India</p>
+
+        <a href="mailto:yourmail@gmail.com" class="btn">
+            Send Email
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Hansika Janjanam | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
